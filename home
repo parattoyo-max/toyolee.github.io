@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toyo</title>
+
+<style>
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #111;
+    max-width: 720px;
+    margin: 120px auto;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+h1 {
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 80px;
+}
+
+h2 {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 60px;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+a {
+    color: #111;
+    text-decoration: none;
+}
+
+a:hover {
+    opacity: 0.6;
+}
+
+footer {
+    margin-top: 120px;
+    font-size: 13px;
+    color: #666;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Toyo</h1>
+
+<h2>Projects</h2>
+<ul>
+    <li><a href="#">The Holes — 2024</a></li>
+    <li><a href="#">Scanning Residue — 2025</a></li>
+    <li><a href="#">Archive in Progress — 2026</a></li>
+</ul>
+
+<h2>Text</h2>
+<ul>
+    <li>Statement (PDF)</li>
+    <li>Research Notes</li>
+</ul>
+
+<h2>CV</h2>
+<ul>
+    <li>Education</li>
+    <li>Exhibitions</li>
+    <li>Contact</li>
+</ul>
+
+<footer>
+© 2026 Toyo
+</footer>
+
+</body>
+</html>
